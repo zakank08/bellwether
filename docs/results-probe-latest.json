@@ -217,9 +217,8 @@
   "MD": [
    {
     "url": "https://elections.maryland.gov/elections/2024/general_Results/index.html",
-    "result": "ok",
-    "http": 200,
-    "type": "text/html"
+    "result": "challenge",
+    "http": 403
    }
   ],
   "ME": [
@@ -486,8 +485,8 @@
   ]
  },
  "summary": {
-  "ok": 36,
-  "challenge": 9,
+  "ok": 35,
+  "challenge": 10,
   "blocked": 4,
   "unreachable": 1
  }
