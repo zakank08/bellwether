@@ -217,8 +217,9 @@
   "MD": [
    {
     "url": "https://elections.maryland.gov/elections/2024/general_Results/index.html",
-    "result": "challenge",
-    "http": 403
+    "result": "ok",
+    "http": 200,
+    "type": "text/html"
    }
   ],
   "ME": [
@@ -309,8 +310,9 @@
   "NH": [
    {
     "url": "https://www.sos.nh.gov/2024-general-election-results",
-    "result": "challenge",
-    "http": 403
+    "result": "ok",
+    "http": 200,
+    "type": "text/html"
    }
   ],
   "NJ": [
@@ -485,8 +487,8 @@
   ]
  },
  "summary": {
-  "ok": 35,
-  "challenge": 10,
+  "ok": 37,
+  "challenge": 8,
   "blocked": 4,
   "unreachable": 1
  }
