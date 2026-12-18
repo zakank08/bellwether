@@ -1,6 +1,6 @@
 {
  "_about": "National polls (presidential approval and the generic congressional ballot) collected by hand from each pollster's own release, because our main poll feed (VoteHub) stopped carrying most of these after June 2026. Every entry links to the release it was read from. Polls VoteHub also has are skipped automatically, so adding one here never double-counts it. question: 'approval' (Trump job approval) or 'generic' (which party's House candidate). population: lv, rv or a (all adults). Never add a poll without a working link to the pollster's release.",
- "collected": "2026-12-16",
+ "collected": "2026-12-18",
  "polls": [
   {
    "pollster": "YouGov",
@@ -1377,6 +1377,21 @@
    "url": "https://echeloninsights.com/insights/december-2026-verified-voter-omnibus",
    "auto": true,
    "document": "https://echeloninsights.com/hubfs/_Media%20for%20Insights%20Blog/December%202026%20-%20Voter%20Omnibus%20Topline%20-%20External.pdf"
+  },
+  {
+   "pollster": "Quinnipiac University",
+   "sponsors": [],
+   "start_date": "2026-12-10",
+   "end_date": "2026-12-14",
+   "sample_size": 1054,
+   "population": "rv",
+   "question": "approval",
+   "answers": {
+    "Approve": 37.0,
+    "Disapprove": 57.0
+   },
+   "url": "https://poll.qu.edu/poll-release?releaseid=3973",
+   "auto": true
   }
  ]
 }
