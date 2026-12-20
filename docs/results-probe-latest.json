@@ -37,9 +37,8 @@
    },
    {
     "url": "https://results.enr.clarityelections.com/AR/",
-    "result": "ok",
-    "http": 202,
-    "type": "text/html"
+    "result": "blocked",
+    "http": 403
    }
   ],
   "AZ": [
@@ -67,14 +66,14 @@
    {
     "url": "https://results.enr.clarityelections.com/CO/",
     "result": "ok",
-    "http": 202,
+    "http": 200,
     "type": "text/html"
    },
    {
     "url": "https://results.enr.clarityelections.com/CO/122598/current_ver.txt",
     "result": "ok",
-    "http": 202,
-    "type": "text/html"
+    "http": 200,
+    "type": "text/plain"
    }
   ],
   "CT": [
@@ -138,7 +137,7 @@
    {
     "url": "https://electionresults.iowa.gov/",
     "result": "ok",
-    "http": 202,
+    "http": 200,
     "type": "text/html"
    },
    {
@@ -182,9 +181,8 @@
   "KY": [
    {
     "url": "https://results.enr.clarityelections.com/KY/",
-    "result": "ok",
-    "http": 202,
-    "type": "text/html"
+    "result": "blocked",
+    "http": 403
    },
    {
     "url": "https://elect.ky.gov/Results/Pages/default.aspx",
@@ -250,9 +248,8 @@
    },
    {
     "url": "https://electionresultsfiles.sos.state.mn.us/20241105/ushouse.txt",
-    "result": "ok",
-    "http": 200,
-    "type": "text/plain"
+    "result": "unreachable",
+    "error": "<urlopen error timed out>"
    }
   ],
   "MO": [
@@ -325,9 +322,8 @@
   "NM": [
    {
     "url": "https://electionresults.sos.nm.gov/",
-    "result": "ok",
-    "http": 200,
-    "type": "text/html"
+    "result": "blocked",
+    "http": 403
    }
   ],
   "NV": [
@@ -367,9 +363,8 @@
   "OR": [
    {
     "url": "https://results.oregonvotes.gov/",
-    "result": "ok",
-    "http": 200,
-    "type": "text/html"
+    "result": "blocked",
+    "http": 403
    }
   ],
   "PA": [
@@ -392,7 +387,7 @@
    {
     "url": "https://www.enr-scvotes.org/SC/",
     "result": "ok",
-    "http": 202,
+    "http": 200,
     "type": "text/html"
    }
   ],
@@ -443,9 +438,8 @@
   "VT": [
    {
     "url": "https://electionresults.vermont.gov/",
-    "result": "ok",
-    "http": 200,
-    "type": "text/html"
+    "result": "blocked",
+    "http": 403
    },
    {
     "url": "https://electionarchive.vermont.gov/",
@@ -486,9 +480,9 @@
   ]
  },
  "summary": {
-  "ok": 36,
+  "ok": 34,
   "challenge": 9,
-  "blocked": 4,
+  "blocked": 6,
   "unreachable": 1
  }
 }
