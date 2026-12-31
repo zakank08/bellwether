@@ -310,8 +310,9 @@
   "NH": [
    {
     "url": "https://www.sos.nh.gov/2024-general-election-results",
-    "result": "challenge",
-    "http": 403
+    "result": "ok",
+    "http": 200,
+    "type": "text/html"
    }
   ],
   "NJ": [
@@ -485,8 +486,8 @@
   ]
  },
  "summary": {
-  "ok": 35,
-  "challenge": 9,
+  "ok": 36,
+  "challenge": 8,
   "blocked": 5,
   "unreachable": 1
  }
